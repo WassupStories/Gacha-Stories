@@ -672,6 +672,7 @@ width: 100%;
 }
 
 /* 1. CELULAR (hasta 767px) */
+/* 1. CELULAR (hasta 767px) */
 @media (max-width: 767px) {
   body {
     overflow-x: hidden;
@@ -713,8 +714,34 @@ width: 100%;
     font-size: 17px;
   }
 
+  /* Ajuste final para botones largos y sector2 en celular */
+@media (max-width: 767px) {
   .sector2 {
-    padding-top: 90px;
+    padding-top: 140px;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .Contenedorlinks {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 12px;
+    align-items: stretch;
+  }
+
+  .boton-link {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 12px 14px;
+    font-size: 15px;
+    line-height: 1.3;
+    white-space: normal;
+    word-break: break-word;
+    box-sizing: border-box;
+  }
+}
   }
 
   .sector3 {
