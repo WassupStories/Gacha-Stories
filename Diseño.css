@@ -687,7 +687,73 @@ width: 100%;
     background-attachment: scroll !important;
   }
 
-  /* Temporada 1 (#i3), Temporada 2 (#i4) y .sector3 */
+  /* Desplegables / secciones expandibles en index para celular */
+  details,
+  summary,
+  .desplegable,
+  .panel-desplegable,
+  .acordeon {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .TitleP {
+    font-size: 46px !important;
+    line-height: 1.08 !important;
+    padding: 0 10px !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .title2 {
+    font-size: 40px !important;
+    line-height: 1.08 !important;
+    padding: 0 10px !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .title3 {
+    font-size: 28px !important;
+    padding: 0 10px !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .txtEp {
+    font-size: 24px !important;
+    padding: 0 10px !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .textRubi {
+    display: block !important;
+    font-size: 17px !important;
+    line-height: 1.45 !important;
+    padding: 14px 14px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  .txtnormal {
+    font-size: 17px !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .sector2 {
+    padding-top: 140px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+    box-sizing: border-box !important;
+  }
+
   .sector3,
   #i3,
   #i4 {
@@ -745,71 +811,6 @@ width: 100%;
     box-sizing: border-box !important;
   }
 
-  /* Títulos y textos */
-  .TitleP {
-    font-size: 46px !important;
-    line-height: 1.08 !important;
-    padding: 0 10px !important;
-    max-width: 100% !important;
-    box-sizing: border-box !important;
-  }
-
-  .title2 {
-    font-size: 40px !important;
-    line-height: 1.08 !important;
-    padding: 0 10px !important;
-    max-width: 100% !important;
-    box-sizing: border-box !important;
-  }
-
-  .title3 {
-    font-size: 28px !important;
-    padding: 0 10px !important;
-    max-width: 100% !important;
-    box-sizing: border-box !important;
-  }
-
-  .txtEp {
-    font-size: 24px !important;
-    padding: 0 10px !important;
-    max-width: 100% !important;
-    box-sizing: border-box !important;
-  }
-
-  .textRubi {
-    display: block !important;
-    font-size: 17px !important;
-    line-height: 1.45 !important;
-    padding: 14px 14px !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    margin-left: 0 !important;
-    margin-right: 0 !important;
-    box-sizing: border-box !important;
-  }
-
-  .txtnormal {
-    font-size: 17px !important;
-    max-width: 100% !important;
-    box-sizing: border-box !important;
-  }
-
-  /* Secciones y botones */
-  .sector4 {
-    width: 100% !important;
-    max-width: 100% !important;
-    overflow-x: hidden !important;
-    box-sizing: border-box !important;
-  }
-
-  .sector2 {
-    padding-top: 140px !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    overflow-x: hidden !important;
-    box-sizing: border-box !important;
-  }
-
   .Contenedorlinks {
     width: 100% !important;
     max-width: 100% !important;
@@ -832,7 +833,58 @@ width: 100%;
     box-sizing: border-box !important;
   }
 
-  /* Galería y Secretos: 4 columnas por fila en celular */
+  .encabezado-principal {
+    padding: 20px 12px 8px !important;
+  }
+
+  .capa-carrusel {
+    margin-top: 12px !important;
+    padding: 10px 6px !important;
+  }
+
+  .contenedor-carrusel {
+    max-width: 100% !important;
+    padding: 0 4px !important;
+  }
+
+  .tira-tarjetas {
+    gap: 14px !important;
+    padding: 10px 6px !important;
+  }
+
+  .tarjetas-extra {
+    width: 210px !important;
+    padding: 10px !important;
+  }
+
+  .tituloTar {
+    font-size: 1.45rem !important;
+  }
+
+  .marcoImg {
+    height: 240px !important;
+    margin-bottom: 10px !important;
+  }
+
+  .boton-tiktok {
+    font-size: 0.85rem !important;
+    padding: 8px !important;
+  }
+
+  .B-flecha {
+    width: 38px !important;
+    height: 38px !important;
+    font-size: 1.35rem !important;
+  }
+
+  .flecha-izquierda {
+    left: 4px !important;
+  }
+
+  .flecha-derecha {
+    right: 4px !important;
+  }
+
   .capa-superior {
     width: 96% !important;
     max-width: 100% !important;
@@ -889,3 +941,100 @@ width: 100%;
 
   .marcoFoto img {
     width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    display: block !important;
+  }
+
+  .btn-inicio,
+  .btn-person {
+    font-size: 1.2rem !important;
+    padding: 9px 12px !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .modal-contenido {
+    width: 95% !important;
+    max-width: 95% !important;
+    padding: 16px !important;
+    box-sizing: border-box !important;
+  }
+}
+
+/* =========================================
+   2. TABLET (768px a 1024px)
+   ========================================= */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .TitleP {
+    font-size: 78px;
+    line-height: 1.05;
+  }
+
+  .title2 {
+    font-size: 68px;
+    line-height: 1.08;
+  }
+
+  .title3 {
+    font-size: 38px;
+  }
+
+  .textRubi {
+    font-size: 24px;
+    padding: 18px 24px;
+  }
+
+  .sector2 {
+    padding-top: 220px;
+  }
+
+  .sector3,
+  #i3,
+  #i4 {
+    width: 100%;
+    max-width: 100%;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+  }
+
+  .video iframe,
+  iframe {
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .tarjetas-extra {
+    width: 230px;
+  }
+
+  .marcoImg {
+    height: 280px;
+  }
+
+  .contenedor-externo {
+    width: 92%;
+    padding: 30px 24px;
+  }
+
+  .galeria-grid {
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 20px;
+  }
+}
+
+/* =========================================
+   3. COMPU (desde 1025px)
+   ========================================= */
+@media (min-width: 1025px) {
+  .contenedor-carrusel {
+    max-width: 95%;
+  }
+
+  .contenedor-externo {
+    max-width: 1100px;
+  }
+}
