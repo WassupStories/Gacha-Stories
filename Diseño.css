@@ -672,9 +672,11 @@ width: 100%;
 }
 
 /* 1. CELULAR (hasta 767px) */
-/* 1. CELULAR (hasta 767px) */
 @media (max-width: 767px) {
+  html,
   body {
+    width: 100%;
+    max-width: 100%;
     overflow-x: hidden;
   }
 
@@ -708,19 +710,46 @@ width: 100%;
     font-size: 18px;
     line-height: 1.45;
     padding: 14px 16px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
   }
 
   .txtnormal {
     font-size: 17px;
   }
 
-  /* Ajuste final para botones largos y sector2 en celular */
-@media (max-width: 767px) {
   .sector2 {
     padding-top: 140px;
     width: 100%;
     max-width: 100%;
     overflow-x: hidden;
+  }
+
+  .sector3,
+  #i3,
+  #i4 {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    overflow-x: hidden;
+    box-sizing: border-box;
+  }
+
+  .video {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 10px;
+    box-sizing: border-box;
+  }
+
+  .video iframe,
+  iframe {
+    max-width: 100%;
   }
 
   .Contenedorlinks {
@@ -740,20 +769,6 @@ width: 100%;
     white-space: normal;
     word-break: break-word;
     box-sizing: border-box;
-  }
-}
-  }
-
-  .sector3 {
-    background-attachment: scroll;
-  }
-
-  .boton-link {
-    width: auto;
-    min-width: 140px;
-    max-width: 90%;
-    padding: 12px 22px;
-    font-size: 17px;
   }
 
   .encabezado-principal {
@@ -825,22 +840,22 @@ width: 100%;
   }
 
   .galeria-grid {
-    grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
-    gap: 14px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
     padding: 4px;
   }
 
   .tarjeta-img {
-    padding: 10px;
+    padding: 8px;
   }
 
   .tituloFoto {
-    font-size: 0.95rem;
-    margin-bottom: 8px;
+    font-size: 0.85rem;
+    margin-bottom: 6px;
   }
 
   .marcoFoto {
-    height: 185px;
+    height: 130px;
   }
 
   .btn-inicio,
@@ -878,6 +893,16 @@ width: 100%;
 
   .sector2 {
     padding-top: 220px;
+  }
+
+  .sector3,
+  #i3,
+  #i4 {
+    width: 100%;
+    max-width: 100%;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: scroll;
   }
 
   .tarjetas-extra {
