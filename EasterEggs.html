@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easter Eggs ...</title>
+    <link rel="stylesheet" href="Diseño.css">
+</head>
+<body>
+    <section class="sector4">
+        <h1 class="title2" id="iEpRosa">Secretos del Libro de Decoud!</h1>
+    </section>
+
+    <section class="sector2">
+        <div class="contenedor-externo">
+            <h2 class="subtitulo-galeria"><b>Toca las tarjetas para ver qué hay dentro!!</b></h2>
+
+            <div class="galeria-grid">
+                <div class="tarjeta-img tarjeta-secreto"
+                    data-titulo-secreto="Meme_1"
+                    data-img-secreto="imgSecretos/Meme_1.jpeg">
+                    <h3 class="tituloFoto">Secreto #1</h3>
+                    <div class="marcoFoto">
+                        <img src="imgSecretos/Secret.jpeg" alt="Secreto oculto">
+                    </div>
+                </div>
+
+                <div class="tarjeta-img tarjeta-secreto"
+                    data-titulo-secreto="Cumpleaños16"
+                    data-img-secreto="imgSecretos/Cumpleaños16.jpeg">
+                    <h3 class="tituloFoto">Secreto #2</h3>
+                    <div class="marcoFoto">
+                        <img src="imgSecretos/Secret.jpeg" alt="Secreto oculto">
+                    </div>
+                </div>
+
+                <div class="tarjeta-img tarjeta-secreto"
+                    data-titulo-secreto="PaginaAmor"
+                    data-img-secreto="imgSecretos/PaginaAmor.jpeg">
+                    <h3 class="tituloFoto">Secreto #3</h3>
+                    <div class="marcoFoto">
+                        <img src="imgSecretos/Secret.jpeg" alt="Secreto oculto">
+                    </div>
+                </div>
+
+                <div class="tarjeta-img tarjeta-secreto"
+                    data-titulo-secreto="PaginaGrasa"
+                    data-img-secreto="imgSecretos/PaginaGrasa.jpeg">
+                    <h3 class="tituloFoto">Secreto #4</h3>
+                    <div class="marcoFoto">
+                        <img src="imgSecretos/Secret.jpeg" alt="Secreto oculto">
+                    </div>
+                </div>
+
+                <div class="tarjeta-img tarjeta-secreto"
+                    data-titulo-secreto="PaginaLeche"
+                    data-img-secreto="imgSecretos/PaginaLeche.jpeg">
+                    <h3 class="tituloFoto">Secreto #5</h3>
+                    <div class="marcoFoto">
+                        <img src="imgSecretos/Secret.jpeg" alt="Secreto oculto">
+                    </div>
+                </div>
+            </div>
+
+            <br>
+            <br>
+            <br>
+
+            <p class="textRubi btn-person" id="iPersonalized"><a href="Index.html">Volver a la página de inicio </a></p>
+        </div>
+    </section>
+
+    <!-- Modal para ver la imagen en grande -->
+    <div id="modal-secreto" class="modal-secreto">
+        <div class="modal-contenido">
+            <span id="cerrar-modal" class="cerrar-modal">&times;</span>
+            <h2 id="modal-titulo"></h2>
+            <img id="modal-img" src="" alt="Easter Egg descubierto">
+        </div>
+    </div>
+
+    <script>
+        const TarjetasSecreto = document.querySelectorAll('.tarjeta-secreto');
+        const modal = document.getElementById('modal-secreto');
+        const modalImg = document.getElementById('modal-img');
+        const modalTitulo = document.getElementById('modal-titulo');
+        const cerrarModal = document.getElementById('cerrar-modal');
+
+        TarjetasSecreto.forEach(tarjeta => {
+            tarjeta.addEventListener('click', () => {
+                const tituloReal = tarjeta.getAttribute('data-titulo-secreto');
+                const imgReal = tarjeta.getAttribute('data-img-secreto');
+
+                // Cambiar título e img de la tarjeta
+                tarjeta.querySelector('.tituloFoto').textContent = tituloReal;
+                tarjeta.querySelector('img').src = imgReal;
+                tarjeta.classList.add('desbloqueado');
+
+                // Img en grande con nombre revelado
+                modalTitulo.textContent = tituloReal;
+                modalImg.src = imgReal;
+                modal.classList.add('activo');
+            });
+        });
+
+        // Cerrar al tocar X o fondo oscuro
+        cerrarModal.addEventListener('click', () => {
+            modal.classList.remove('activo');
+        });
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.classList.remove('activo');
+            }
+        });
+    </script>
+</body>
+</html>

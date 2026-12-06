@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Extras de la miniserie de Gacha </title>
+    <link rel="stylesheet" href="Diseño.css">
+</head>
+<body class="Diseño-Extras">
+
+<header class="encabezado-principal">
+<h1 class="title2" id="iEpVerde">Bienvenido a los extras especiales de Gacha Storis! </h1>
+<br>
+<br>
+<p class="textRubi" id="iBlack"><b>Aquí se prsentarán algunos extras que hemos creado juntas, esta parte de nuestro sitio web está sin finalizar, pues siempre se nos ocurren nuevas ideas. </b></p>
+<br>
+<p class="textRubi" id="iBlack"><b>A continuación: los videos que quieran ver en esta parte específica del sitio web, los llevará directamente a la aplicación, porque sino no carga el contenido (simplemente es tktk) </b></p>
+
+</header>
+
+<main class="capa-superior">
+
+    <section class="capa-carrusel">
+    <br>
+<h2 class="title3" id=""> Mini Historias paralelas </h2>
+<br>
+<br>
+<!--Carrusel -->
+<div class="contenedor-carrusel">
+<button class="B-flecha flecha-izquierda" id="btnIz" aria-label="Anterior">&lt;</button>
+<div class="tira-tarjetas" id="tiraTarjetas">
+
+<!--Tarjeta 1 -->
+
+<div class="tarjetas-extra">
+<h3 class="tituloTar">Trailer 1: <br> Temporada <b>2</b> </h3>
+<div class="marcoImg">
+<img src="imgExtras/Trailer1.jpeg" alt="Trailer 1">
+</div>
+<a href="https://www.tiktok.com/@gch4_stories/video/7696222597456956679" target="_blank" class="boton-tiktok">Ver desde la aplicación</a>
+</div>
+
+<!--Tarjeta 2 -->
+<div class="tarjetas-extra">
+<h3 class="tituloTar">Trailer 2: <br> Temporada <b>2</b> </h3>
+<div class="marcoImg">
+<img src="imgExtras/Trailer2.jpeg" alt="Trailer2">
+</div>
+<a href="https://www.tiktok.com/@gch4_stories/video/7696933048100949269" target="_blank" class="boton-tiktok">Ver desde la aplicación</a>
+    </div>
+
+    <!--Tarjeta 3 -->
+<div class="tarjetas-extra">
+<h3 class="tituloTar"> El Rey <br>Infiel </h3>
+<div class="marcoImg">
+<img src="imgExtras/El rey infiel.jpeg" alt="El Rey Infiel">
+</div>
+<a href="https://www.tiktok.com/@gch4_stories/video/7570364809955265813" target="_blank" class="boton-tiktok">Ver desde la aplicación</a>
+    </div>
+    
+    <!--Tarjeta 4 -->
+<div class="tarjetas-extra">
+<h3 class="tituloTar">La Princesa Perdida</h3>
+<div class="marcoImg">
+<img src="imgExtras/Princesa Perdida.jpeg" alt="La Princesa Perdida">
+</div>
+<a href="https://www.tiktok.com/@gch4_stories/video/7571101404958346516" target="_blank" class="boton-tiktok">Ver desde la aplicación</a>
+    </div>
+
+    <!--Tarjeta 5 -->
+<div class="tarjetas-extra">
+<h3 class="tituloTar">Fiesta de Halloween</h3>
+<div class="marcoImg">
+<img src="imgExtras/Halloween.jpeg" alt="Halloween">
+</div>
+<a href="https://www.tiktok.com/@gch4_stories/video/7568487015788940565" target="_blank" class="boton-tiktok">Ver desde la aplicación</a>
+    </div>
+    <!--Tarjeta 6 -->
+<div class="tarjetas-extra">
+<h3 class="tituloTar">Hey! Mister Policeman</h3>
+<div class="marcoImg">
+<img src="imgExtras/Policeman.jpeg" alt="Policeman">
+</div>
+<a href="https://www.tiktok.com/@gch4_stories/video/7569770850094763285" target="_blank" class="boton-tiktok">Ver desde la aplicación</a>
+    </div>
+
+<div class="tarjetas-extra">
+<h3 class="tituloTar">Sin Contenido</h3>
+<div class="marcoImg">
+<img src="imgExtras/Sic.jpeg" alt="Sicontenido">
+</div>
+<a href="https://www.tik tok.com/usuario/video/id" target="_blank" class="boton-tiktok">Ver desde la aplicación</a>
+    </div>
+
+    <button class="B-flecha flecha-derecha" id="btnDer" aria-label="siguiente">&gt;</button>
+
+  </div>
+
+
+</div>
+
+</section>
+</main>
+<br>
+<p class="textRubi btn-inicio" id="iBlack"><a href="Index.html">Volver a la página de inicio </a></p>
+<script>
+
+    <!--Flecha Derecha -->
+const tira = document.getElementById('tiraTarjetas');
+const btnIz = document.getElementById('btnIz');
+const btnDer = document.getElementById('btnDer');
+
+btnDer.addEventListener('click', () => {
+    tira.scrollBy({left:320, behavior: 'smooth'});
+})
+
+<!--Flecha Izquierda -->
+
+btnIz.addEventListener('click', () => {
+    tira.scrollBy({left:-320, behavior: 'smooth'});
+})
+
+</script>
+
+</body>
+</html>

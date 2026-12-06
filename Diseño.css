@@ -1,0 +1,674 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Isometra&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Titan+One&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap');
+
+
+*{
+
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+}
+
+
+body{
+
+background-color: rgb(250, 248, 246);
+
+
+}
+
+.sector1{
+
+position: sticky;
+top: 0;
+height: 100vh;
+background-image: url(backgrounds/Index.jpeg);
+background-color: #ffb6c1;
+background-size: cover;
+background-position: center;
+
+display: flex;
+justify-content: center;
+align-items: center;
+z-index: 1;
+}
+
+.TitleP{
+
+font-family: 'Fredoka', cursive, sans-serif;
+font-size: 120px;
+font-weight: 1200;
+color: #a8d5f2; 
+text-align: center;
+
+
+text-shadow: -2px -2px 0 #ffffff,
+              2px -2px 0 #ffffff,
+             -2px 2px 0 #ffffff,
+              2px  2px 0 #ffffff,
+
+    -5px -5px 0 #2a3a5e,  
+     5px -5px 0 #2a3a5e,
+    -5px  2px 0 #2a3a5e,
+     5px  5px 0 #2a3a5e,
+    -5px  0px 0 #2a3a5e,
+     5px  0px 0 #2a3a5e,
+     0px -5px 0 #2a3a5e,
+     0px  5px 0 #2a3a5e;
+
+     
+}
+
+.sector2{
+
+position: relative;
+    min-height: 100vh;
+
+    background-color: rgba(251, 231, 243, 0.90);
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 450px;
+    z-index: 2
+
+}
+
+.sector3{
+position:relative;
+min-height: 100vh;
+background-color: #ffbac4;
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+
+background-attachment: fixed;
+
+
+}
+
+#i3{
+
+background-image: url(backgrounds/Cine.jpeg);
+
+
+}
+
+#i4{
+
+background-image: url(backgrounds/Temporada2.jpg);
+
+}
+
+
+.sector4{
+
+position: sticky;
+top: 0;
+height: 100vh;
+background-image: url(backgrounds/Galeria.jpeg);
+background-color: #ffb6c1;
+background-size: cover;
+background-position: center;
+
+display: flex;
+justify-content: center;
+align-items: center;
+z-index: 1;
+}
+
+.Contenedorlinks{
+
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 20px;
+width: 100%;
+}
+
+.boton-link {
+background-color: #ffffff;
+border: 3px solid #b7a3bb;
+padding: 15px 30px;
+width: 150px;
+text-align: center;
+text-decoration: none;
+font-size: 20px;
+font-weight: 700;
+color: #7fa4d3;
+border-radius: 12px;
+    box-shadow: 4px 4px 0px rgba(121, 95, 115, 0.67);
+}
+
+
+
+a{
+
+text-decoration: none;
+
+
+}
+
+ul{
+
+list-style-type: none;
+
+}
+
+
+
+
+.textRubi{
+text-decoration: none;
+font-family: 'Sour Gummy', sans-serif;
+font-size: 30px;
+padding: 20px;
+margin: 0 auto;
+max-width: 1200px;
+}
+#iBlue{
+
+color: #6f7cda;
+
+}
+#iBlack{
+
+color: #020202;
+
+}
+
+#iCeleste{
+
+color:#00b6ff;;
+
+}
+
+#iBlackWith{
+background-color: #ffffff;
+color:#020202;;
+
+}
+
+
+.txtnormal{
+
+font-family: 'Titan One', sans-serif ;
+color:#8b56ed;
+font-size: 23px;
+}
+
+.txtEp{
+
+font-family: 'BBH Bogle', cursive, sans-serif;
+font-size: 40px;
+font-weight: 1200;
+text-align: center;
+
+}
+
+.title2{
+
+font-family: 'Fredoka', cursive, sans-serif;
+font-size: 100px;
+font-weight: 1200;
+text-align: center;
+
+ 
+}
+
+.title3{
+
+font-family: 'Fredoka', cursive, sans-serif;
+font-size: 50px;
+text-align: center;
+color: #ec92f1;
+ 
+}
+
+#iEpLila{
+color: #9f7cf3; 
+text-shadow: -2px -2px 0 #ffffff,
+              2px -2px 0 #ffffff,
+             -2px 2px 0 #ffffff,
+              2px  2px 0 #ffffff,
+
+    -5px -5px 0 #2a3a5e,  
+     5px -5px 0 #2a3a5e,
+    -5px  2px 0 #2a3a5e,
+     5px  5px 0 #2a3a5e,
+    -5px  0px 0 #2a3a5e,
+     5px  0px 0 #2a3a5e,
+     0px -5px 0 #2a3a5e,
+     0px  5px 0 #2a3a5e;
+
+
+}
+
+#iEpVerde{
+
+color: #8eee9e; 
+text-shadow: -2px -2px 0 #ffffff,
+              2px -2px 0 #ffffff,
+             -2px 2px 0 #ffffff,
+              2px  2px 0 #ffffff,
+
+    -5px -5px 0 #2a5e31,  
+     5px -5px 0 #2a5e31,
+    -5px  2px 0 #2a5e31,
+     5px  5px 0 #2a5e31,
+    -5px  0px 0 #2a5e31,
+     5px  0px 0 #2a5e31,
+     0px -5px 0 #2a5e31,
+     0px  5px 0 #2a5e31;
+
+
+
+}
+
+#iEpRosa{
+
+color: #f37ccd;
+text-shadow: -2px -2px 0 #ffffff,
+              2px -2px 0 #ffffff,
+             -2px 2px 0 #ffffff,
+              2px  2px 0 #ffffff,
+
+    -5px -5px 0 #b62db7,  
+     5px -5px 0 #b62db7,
+    -5px  2px 0 #b62db7,
+     5px  5px 0 #b62db7,
+    -5px  0px 0 #b62db7,
+     5px  0px 0 #b62db7,
+     0px -5px 0 #b62db7,
+     0px  5px 0 #b62db7;
+
+
+
+}
+
+
+
+.video{
+
+text-align: center;
+list-style: none;
+
+}
+
+
+
+.encabezado-principal{
+
+text-align: center;
+padding: 30px 20px 10px;
+
+}
+
+.capa-carrusel{
+
+margin-top: 20px;
+padding: 20px;
+
+}
+
+.contenedor-carrusel{
+
+position: relative;
+max-width: 95%;
+margin: 0 auto;
+display: flex;
+align-items: center;
+
+}
+
+.tira-tarjetas {
+    display: flex;
+    flex-wrap: nowrap; /* No las manda abajo */
+    gap: 25px;
+    overflow-x: auto;  /* Permite el desplazamiento horizontal */
+    scroll-behavior: smooth;
+    padding: 15px 10px;
+    scrollbar-width: thin;
+}
+
+.tarjetas-extra {
+    flex-shrink: 0; /* <-- ¡ESTO EVITA QUE SE ACHIQUEN! */
+    width: 250px;   /* Ancho fijo e igual para todas */
+    background: #e1f5fe;
+    border: 3px solid #000;
+    border-radius: 16px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 6px 0px #000;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.tarjetas-extra:hover{
+
+transform: translateY(-5px);
+box-shadow: 0 10px 0px;
+
+}
+
+.tituloTar{
+
+font-size: 2.0rem;
+color: #ec92f1;
+text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+text-align: center;
+
+}
+.marcoImg {
+    width: 100%;
+    height: 320px;
+    border: 2px solid #000;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #fff;
+    margin-bottom: 12px;
+}
+
+.marcoImg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.boton-tiktok{
+        width: 100%;
+    padding: 10px;
+    background-color: #e8f5e9;
+    color: #000;
+    border: 2px solid #000;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95rem;
+    text-align: center;
+    box-shadow: 0 3px 0 #000;
+    transition: background 0.2s;
+}
+
+.btn-aplicacion:hover {
+    background-color: #c8e6c9;
+}
+
+/* FLECHAS DE NAVEGACIÓN (< y >) */
+.B-flecha {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    border: 3px solid #000;
+    font-size: 1.8rem;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 10;
+    box-shadow: 0 4px 0 #000;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.B-flecha:hover {
+    background-color: #e3f2fd;
+    transform: translateY(-50%) scale(1.1);
+}
+
+.flecha-izquierda {
+    left: -15px;
+}
+
+.flecha-derecha {
+    right: -15px;
+}
+
+
+body.Diseño-Extras{
+
+background-color: #8b56ed;
+background-image: url(backgrounds/Extras.jpeg);
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+min-height: 100vh;
+color: #333;
+overflow-x: hidden;
+
+}
+
+.capa-superior{
+
+background-color: white;
+width: 90%;
+max-width: 1000px;
+margin: 30px auto 50px auto;
+padding: 15px 20px 20px;
+border-radius: 20px;
+border: 4px solid black;
+box-shadow: 0 10px 30px rgba(0 , 0, 0, 0.4);
+
+}
+.btn-inicio{
+
+width: 100%;
+    padding: 10px;
+    background-color: #e8f5e9;
+    color: #000;
+    border: 2px solid #000;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 2rem;
+    text-align: center;
+    box-shadow: 0 3px 0 #000;
+    transition: background 0.2s;
+
+}
+
+
+.contenedor-externo{
+
+background-color: #fafafa;
+width: 92%;
+max-width: 1100px;
+min-height: 90vh;
+padding: 40px 30px;
+border-radius: 25px;
+border: none;
+box-shadow: 0 10px 30px rgba(0 , 0, 0, 0.25);
+box-sizing: border-box;
+
+}
+
+.subtitulo-galeria{
+
+font-family: 'Fredoka', cursive, sans-serif ;
+text-align: center;
+font-size: 2rem;
+color: #020202;
+margin-bottom: 30px;
+
+}
+
+.galeria-grid{
+
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap: 25px;
+padding: 10px;
+
+}
+
+.tarjeta-img{
+
+background-color: #ffffff;
+border: 16px;
+padding: 15px;
+display: flex;
+flex-direction: column;
+align-items: center;
+box-shadow: 0 4px 12px rgba(0 , 0, 0, 0.08);
+transition: transform 0.2 ease, box-shadow 0.2s ease;
+}
+
+.tarjeta-img:hover{
+
+transform: translateY(-5px);
+box-shadow: 0 8px 20px rgba(0 , 0, 0, 0.15);
+
+}
+
+.tituloFoto{
+
+font-family: 'Fredoka', cursive, sans-serif ;
+margin-bottom: 30px;
+font-size: 1.1rem;
+color: #ebb9ff;
+margin-bottom: 10px;
+text-align: center;
+
+}
+
+.marcoFoto{
+
+width:100%;
+height:250px;
+border-radius: 12px;
+overflow: hidden;
+background-color: #e3b5b6;
+
+}
+
+.marcoFoto img{
+
+width:100%;
+height:100%;
+object-fit: cover;
+object-position: center;
+
+}
+
+#iPersonalized{
+
+
+color: #9f7cf3; 
+text-shadow: -2px -2px 0 #ffffff,
+              2px -2px 0 #ffffff,
+             -2px 2px 0 #ffffff,
+              2px  2px 0 #ffffff,
+
+    -5px -5px 0 #9f7cf3,  
+     5px -5px 0 #9f7cf3,
+    -5px  2px 0 #9f7cf3,
+     5px  5px 0 #9f7cf3,
+    -5px  0px 0 #9f7cf3,
+     5px  0px 0 #9f7cf3,
+     0px -5px 0 #9f7cf3,
+     0px  5px 0 #9f7cf3;
+
+
+
+}
+
+.btn-person{
+
+width: 100%;
+    padding: 10px;
+    background-color: #e8f5e9;
+    color: #511963;
+    border: 2px solid #511963;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 2rem;
+    text-align: center;
+    box-shadow: 0 3px 0 #511963;
+    transition: background 0.2s;
+
+
+
+}
+
+.tarjeta-secreto {
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tarjeta-secreto:hover {
+    transform: scale(1.03);
+}
+
+.tarjeta-secreto:not(.desbloqueado) .marcoFoto {
+    background-color: #000;
+}
+
+.modal-secreto {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.85);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-secreto.activo {
+    display: flex;
+}
+
+.modal-contenido {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 18px;
+    max-width: 90%;
+    max-height: 90vh;
+    text-align: center;
+    position: relative;
+    animation: zoomSecreto 0.3s ease;
+}
+
+.modal-contenido img {
+    max-width: 100%;
+    max-height: 70vh;
+    border-radius: 12px;
+    margin-top: 10px;
+    object-fit: contain;
+}
+
+.cerrar-modal {
+    position: absolute;
+    top: 10px;
+    right: 16px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #333;
+}
+
+@keyframes zoomSecreto {
+    from {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
