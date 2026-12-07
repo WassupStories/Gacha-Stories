@@ -1,3 +1,5 @@
+
+
 @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Isometra&display=swap');
 
 @import url('https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
@@ -177,6 +179,13 @@ max-width: 1200px;
 color: #6f7cda;
 
 }
+
+#iGreen{
+
+color: #00f382;
+
+}
+
 #iBlack{
 
 color: #020202;
@@ -200,6 +209,15 @@ color:#020202;;
 
 font-family: 'Titan One', sans-serif ;
 color:#8b56ed;
+font-size: 23px;
+}
+
+.txtnormal2{
+
+font-family: 'Titan One', sans-serif ;
+
+color:#109226;
+
 font-size: 23px;
 }
 
@@ -439,6 +457,19 @@ body.Diseño-Extras{
 
 background-color: #8b56ed;
 background-image: url(backgrounds/Extras.jpeg);
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+min-height: 100vh;
+color: #333;
+overflow-x: hidden;
+
+}
+
+body.Diseño-Extras2{
+
+background-color: #56ed7c;
+background-image: url(backgrounds/Whatsa.jpeg);
 background-size: cover;
 background-position: center;
 background-attachment: fixed;
@@ -698,36 +729,6 @@ width: 100%;
     box-sizing: border-box !important;
   }
 
-  /* .sector1 base y .sector2 como capa suelta encima en celular */
-  .sector1 {
-    display: flex !important;
-    flex-direction: column !important;
-    justify-content: flex-start !important;
-    align-items: center !important;
-    position: relative !important;
-    z-index: 1 !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    min-height: 220px !important;
-    height: auto !important;
-    padding-bottom: 95px !important;
-    box-sizing: border-box !important;
-  }
-
-  .sector2 {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    position: relative !important;
-    z-index: 2 !important;
-    margin-top: -85px !important;
-    padding-top: 24px !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    overflow-x: hidden !important;
-    box-sizing: border-box !important;
-  }
-
   .TitleP {
     font-size: 46px !important;
     line-height: 1.08 !important;
@@ -773,6 +774,14 @@ width: 100%;
   .txtnormal {
     font-size: 17px !important;
     max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .sector2 {
+    padding-top: 140px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: hidden !important;
     box-sizing: border-box !important;
   }
 

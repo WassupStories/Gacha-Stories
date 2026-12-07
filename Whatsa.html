@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp</title>
+    <link rel="stylesheet" href="Diseño.css">
+
+</head>
+
+<body class="Diseño-Extras2">
+
+
+<header class="encabezado-principal">
+<h1 class="title2" id="iEpVerde">WhatsApp y stickers</h1>
+<br>
+<br>
+<p class="textRubi" id="iBlackWith"><b>Desde esta sección, podrán acceder al canal principal y original en WhatsApp de Gacha Storis!</b></p>
+<br>
+<p class="textRubi" id="iBlackWith"><b>También estarán el acceso directo de descarga a nuestros stickers personalizados en Sticker.ly! para quienes quieran verlos o usarlos. </b></p>
+
+</header>
+
+<main class="capa-superior">
+
+    <section class="capa-carrusel">
+    <br>
+<h2 class="title3" id="iGreen"> Paquetes de Stickers de Gacha Storis ❤ </h2>
+<br>
+<br>
+<!--Carrusel -->
+<div class="contenedor-carrusel">
+<button class="B-flecha flecha-izquierda" id="btnIz" aria-label="Anterior">&lt;</button>
+<div class="tira-tarjetas" id="tiraTarjetas">
+
+<!--Tarjeta 1 -->
+
+<div class="tarjetas-extra">
+<h3 class="tituloTar" id="iGreen">Visitar cuenta Sticker.ly<br></h3>
+<div class="marcoImg">
+<img src="imgWhatsa/Stickerly.jpeg" alt="Cuenta Gacha Storis">
+</div>
+<a href="https://sticker.ly/user/www.gacha.com" target="_blank" class="boton-tiktok">Ver desde la aplicación</a>
+</div>
+
+<!--Tarjeta 2 -->
+
+<div class="tarjetas-extra">
+<h3 class="tituloTar" id="iGreen">Paquete clásico 1: <br></h3>
+<div class="marcoImg">
+<img src="imgWhatsa/clasic1.jpeg" alt="Clásicos">
+</div>
+<a href="https://sticker.ly/s/STHL5Q" target="_blank" class="boton-tiktok">Ver desde la aplicación</a>
+    </div>
+
+    <!--Tarjeta 3 -->
+
+<div class="tarjetas-extra">
+<h3 class="tituloTar" id="iGreen"> Paquete Fanarts 1:</h3>
+<div class="marcoImg">
+<img src="imgWhatsa/FanA1.jpeg" alt="FanA1">
+</div>
+<a href="https://sticker.ly/s/RUFCOW" target="_blank" class="boton-tiktok">Ver desde la aplicación</a>
+    </div>
+    
+    <!--Tarjeta 4 -->
+<div class="tarjetas-extra">
+<h3 class="tituloTar" id="iGreen"> Paquete Fanarts 2:</h3>
+<div class="marcoImg">
+<img src="imgWhatsa/fanA2.jpeg" alt="fanA2">
+</div>
+<a href="https://sticker.ly/s/00QVE3" target="_blank" class="boton-tiktok">Ver desde la aplicación</a>
+    </div>
+
+    <!--Tarjeta 5 -->
+<div class="tarjetas-extra">
+<h3 class="tituloTar" id="iGreen"> Pronto o en futuro! </h3>
+<div class="marcoImg">
+<img src="imgWhatsa/Proximamente.jpeg" alt="fanA2">
+</div>
+<a href="   " target="_blank" class="boton-tiktok">Ver desde la aplicación</a>
+    </div>
+
+    <button class="B-flecha flecha-derecha" id="btnDer" aria-label="siguiente">&gt;</button>
+
+  </div>
+
+
+</div>
+
+</section>
+</main>
+<br>
+<br>
+<br>
+        <p class="textRubi" id="iBlackWith"><b>Visita nuestro </b><a href="https://whatsapp.com/channel/0029VbAzoLgDzgT3JclFzv0k"><span class="txtnormal2"><b>Canal</b> de <b>Whatsapp</b></span>></a></p><br>
+<br>
+<br>
+<br>
+<br>
+<p class="textRubi btn-inicio" id="iBlack"><a href="index.html">Volver a la página de inicio </a></p>
+<script>
+
+    <!--Flecha Derecha -->
+const tira = document.getElementById('tiraTarjetas');
+const btnIz = document.getElementById('btnIz');
+const btnDer = document.getElementById('btnDer');
+
+btnDer.addEventListener('click', () => {
+    tira.scrollBy({left:320, behavior: 'smooth'});
+})
+
+<!--Flecha Izquierda -->
+
+btnIz.addEventListener('click', () => {
+    tira.scrollBy({left:-320, behavior: 'smooth'});
+})
+
+</script>
+
+</body>
+</html>
